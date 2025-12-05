@@ -207,5 +207,5 @@ MIT License - Use freely!
 
 ⭐ If this module saved you time, give it a star!
 
-**Day 2 of 100 Days of DevOps** - Building infrastructure that scales
+**Building infrastructure that scales** 
 EOF
